@@ -1,0 +1,14 @@
+How to run the program!
+
+After opening the command prompt, type "g++ proj1.cpp" to compile the file. 
+Then, to run it, it requires 4 inputs, in this order, each separated by a space: 
+the executable file name, the first number, the second number, then the function you want to run. For example,
+
+a 16 24 1
+
+will run the Euclid algorithm. 
+In the cpp file, there's three functions: euclidAlgorithm, integerCheck, and middleSchool. 
+To run euclidAlgorithm the 4th input must be "1", to run integerCheck the 4th input must be "2", 
+and to run middleSchool the 4th input must be "3". 
+The second and third inputs are the numbers that you want to find the gcd of.
+After typing in the inputs, the function will print the gcd to the command prompt.
